@@ -1,6 +1,6 @@
 module github.com/akamai/cli-purge
 
-go 1.18
+go 1.22.4
 
 require (
 	github.com/akamai/AkamaiOPEN-edgegrid-golang v1.2.2
